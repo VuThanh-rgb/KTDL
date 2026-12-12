@@ -39,5 +39,5 @@ pip install -r requirements.txt
 ## 5. Run Application
 
 ```bash
-streamlit run app/main.py
+streamlit run Streamlit_app.py
 ```
